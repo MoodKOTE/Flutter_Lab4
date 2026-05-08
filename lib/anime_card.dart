@@ -23,13 +23,15 @@ class AnimeCard extends StatelessWidget {
   }
 
   Widget _buildPoster() {
-    return Image.asset(
+  return SizedBox(
+    width: 120,
+    height: 160,
+    child: Image.asset(
       anime.imagePath,
-      height: 550,
-      width: double.infinity,
       fit: BoxFit.cover,
-    );
-  }
+    ),
+  );
+}
 
   Widget _buildInfo() {
     return Padding(
