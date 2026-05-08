@@ -1,17 +1,24 @@
-# anime_catalog
+# Лабораторная работа №4 – Flutter: списки, модели данных и карточки
 
-A new Flutter project.
+**Фамилия, Имя, Группа, Дата сдачи:**  
+Лепилкин Максим Александрович
+ИСП-232
+08.06.26
 
-## Getting Started
+## Что изучили
+- Создание и использование классов-моделей (data class) в Dart.
+- Построение виртуализированных списков с `ListView.builder`.
+- Создание переиспользуемых карточек с изображениями и текстом.
+- Добавление счётчика в AppBar с помощью `actions`.
+- Подключение локальных изображений и настройка `assets` в `pubspec.yaml`.
 
-This project is a starting point for a Flutter application.
+## Скриншот финального приложения
+![Финальное приложение](img/step5_Lepilkin.png)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Инструкция по запуску
+1. Убедиться, что установлен Flutter SDK.
+2. Склонировать репозиторий:  
+   `git clone <URL_репозитория>`
+3. Перейти в папку проекта: `cd Flutter_Lab4`
+4. Получить зависимости: `flutter pub get`
+5. Запустить приложение: `flutter run -d chrome`
